@@ -1,0 +1,167 @@
+.trending {
+  padding: 80px 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.trending-header {
+  text-align: left;
+  margin-bottom: 40px;
+}
+
+.trending-header h2 {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 10px;
+  color: #ffffff;
+}
+
+.trending-header p {
+  font-size: 14px;
+  color: #cccccc;
+  max-width: 360px;
+}
+
+/* two staggered columns */
+.trending-columns {
+  display: flex;
+  gap: 32px;
+}
+
+.trending-column {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+/* vertical offset for right side to create diagonal pattern */
+.right-column {
+  margin-top: 80px;
+}
+
+/* cards */
+.trending-card {
+  background: linear-gradient(
+    135deg,
+    rgba(61, 0, 102, 0.3) 0%,
+    rgba(93, 63, 106, 0.3) 100%
+  );
+  border: 1px solid rgba(157, 78, 221, 0.2);
+  border-radius: 12px;
+  overflow: hidden;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.trending-card:hover {
+  border-color: #9d4edd;
+  transform: translateY(-6px);
+}
+
+.card-image {
+  width: 100%;
+  height: 210px;
+  overflow: hidden;
+  border-radius: 12px 12px 0 0;
+}
+
+.card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.trending-card h3 {
+  font-size: 16px;
+  font-weight: 600;
+  padding: 16px 20px 4px;
+  color: #ffffff;
+}
+
+.artist-role {
+  font-size: 11px;
+  color: #999999;
+  padding: 0 20px 10px;
+}
+
+.price {
+  font-size: 14px;
+  font-weight: 700;
+  color: #9d4edd;
+  padding: 0 20px 16px;
+}
+
+/* Explore More button below last right image */
+.explore-more-btn {
+  margin-top: 20px;
+  align-self: flex-end;        /* aligns to right column edge */
+  padding: 8px 18px;
+  font-size: 12px;
+  font-weight: 600;
+  border-radius: 999px;
+  border: none;
+  cursor: pointer;
+  background: #ffffff;
+  color: #1a0033;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: all 0.3s ease;
+}
+
+.explore-more-btn:hover {
+  background: #9d4edd;
+  color: #ffffff;
+}
+
+/* Tablet: shrink card height and spacing */
+@media (max-width: 900px) {
+  .trending {
+    padding: 60px 16px;
+  }
+
+  .trending-columns {
+    gap: 20px;
+  }
+
+  .right-column {
+    margin-top: 60px;
+  }
+
+  .card-image {
+    height: 180px;            /* reduced height */
+  }
+}
+
+/* Mobile: single column, images smaller */
+@media (max-width: 600px) {
+  .trending {
+    padding: 40px 16px;
+  }
+
+  .trending-columns {
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  .right-column {
+    margin-top: 0;
+  }
+
+  .trending-column {
+    gap: 24px;
+  }
+
+  .card-image {
+    height: 180px;            /* smaller card on phones */
+  }
+
+  .trending-header h2 {
+    font-size: 24px;
+  }
+
+  .explore-more-btn {
+    align-self: flex-start;   /* align left on narrow screens */
+  }
+}

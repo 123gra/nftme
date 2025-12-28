@@ -1,0 +1,188 @@
+.bitcoin-art {
+  padding: 80px 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.bitcoin-art-container {
+  width: 100%;
+  max-width: 1100px;              /* stable desktop width */
+  display: grid;
+  grid-template-columns: 40% 60%; /* image : content */
+  gap: 40px;
+  align-items: center;
+}
+
+/* IMAGE */
+.bitcoin-art-image {
+  display: flex;
+  justify-content: center;
+}
+
+.bitcoin-art-image img {
+  width: 100%;
+  max-width: 420px;               /* nice big image on desktop */
+  border-radius: 24px;
+  object-fit: cover;
+}
+
+/* TEXT + BID CARD */
+.bitcoin-art-content h2 {
+  font-size: 42px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.bitcoin-art-content .artist {
+  font-size: 14px;
+  color: #9d4edd;
+  margin-bottom: 24px;
+}
+
+.bid-section {
+  background: linear-gradient(
+    135deg,
+    rgba(61, 0, 102, 0.3) 0%,
+    rgba(93, 63, 106, 0.3) 100%
+  );
+  border: 1px solid rgba(157, 78, 221, 0.2);
+  border-radius: 16px;
+  padding: 24px 32px;
+  margin-bottom: 24px;
+  max-width: 520px;               /* prevents it from stretching too wide */
+}
+
+.bid-info {
+  display: flex;
+  gap: 24px;
+  align-items: center;
+}
+
+.bid-item {
+  flex: 1;
+}
+
+.bid-item .label {
+  font-size: 12px;
+  color: #999999;
+  margin-bottom: 6px;
+}
+
+.bid-item .value {
+  font-size: 32px;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 4px;
+}
+
+.bid-item .usd {
+  font-size: 14px;
+  color: #cccccc;
+}
+
+.divider {
+  width: 1px;
+  height: 60px;
+  background: rgba(157, 78, 221, 0.2);
+}
+
+.countdown {
+  display: flex;
+  gap: 16px;
+}
+
+.time-box {
+  background: rgba(157, 78, 221, 0.1);
+  padding: 10px 14px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.time-box span {
+  font-size: 20px;
+  font-weight: 700;
+  color: #9d4edd;
+  display: block;
+  margin-bottom: 4px;
+}
+
+.time-box p {
+  font-size: 11px;
+  color: #999999;
+}
+
+.view-art-btn {
+  background: #ffffff;
+  color: #1a0033;
+  border: none;
+  padding: 12px 26px;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.view-art-btn:hover {
+  background: #9d4edd;
+  color: #ffffff;
+}
+
+/* Medium screens (tablet / smaller laptop) */
+@media (max-width: 992px) {
+  .bitcoin-art {
+    padding: 60px 16px;
+  }
+
+  .bitcoin-art-container {
+    max-width: 900px;
+    grid-template-columns: 45% 55%;
+    gap: 24px;
+  }
+
+  .bitcoin-art-image img {
+    max-width: 360px;
+  }
+
+  .bid-section {
+    padding: 20px 24px;
+    max-width: 460px;
+  }
+
+  .bid-item .value {
+    font-size: 28px;
+  }
+}
+
+/* Small screens: stack */
+@media (max-width: 600px) {
+  .bitcoin-art {
+    padding: 40px 16px;
+  }
+
+  .bitcoin-art-container {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .bitcoin-art-image {
+    justify-content: flex-start;
+  }
+
+  .bitcoin-art-image img {
+    max-width: 280px;
+  }
+
+  .bitcoin-art-content h2 {
+    font-size: 26px;
+  }
+
+  .bid-section {
+    max-width: 100%;
+    padding: 18px 18px;
+  }
+
+  .bid-item .value {
+    font-size: 24px;
+  }
+}

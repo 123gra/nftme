@@ -1,0 +1,145 @@
+.navbar {
+  background: transparent;
+  padding: 20px 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.navbar-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar-logo {
+  font-size: 24px;
+  font-weight: 700;
+  color: #ffffff;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.logo-icon-img {
+  height: 40px;
+  width: auto;
+  object-fit: contain;
+}
+
+.logo-icon {
+  color: #9d4edd;
+  font-size: 28px;
+}
+
+.nav-menu {
+  display: flex;
+  list-style: none;
+  gap: 40px;
+  align-items: center;
+}
+
+.nav-menu a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 14px;
+  transition: color 0.3s ease;
+}
+
+.nav-menu a:hover {
+  color: #9d4edd;
+}
+
+.connect-wallet {
+  background: #ffffff;
+  color: #1a0033;
+  border: none;
+  padding: 10px 24px;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  white-space: nowrap;
+}
+
+.connect-wallet:hover {
+  background: #9d4edd;
+  color: #ffffff;
+}
+
+.hamburger {
+  display: none;
+  background: none;
+  border: none;
+  color: #ffffff;
+  font-size: 24px;
+  cursor: pointer;
+  margin-left: 12px;
+}
+
+/* Responsive - Menu stays on right side near Connect Wallet */
+@media (max-width: 768px) {
+  .navbar-container {
+    padding: 0 16px;
+  }
+
+  .nav-menu {
+    position: absolute;
+    top: 80px;
+    left: 0;
+    width: 100%;
+    flex-direction: column;
+    background: rgba(26, 0, 51, 0.95);
+    gap: 20px;
+    padding: 20px;
+    display: none;
+    z-index: 99;
+  }
+
+  .nav-menu.active {
+    display: flex;
+  }
+
+  .hamburger {
+    display: block;
+    order: 3; /* Hamburger stays on right */
+  }
+
+  /* Right-side controls group */
+  .navbar-container > :last-child {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-left: auto;
+  }
+
+  .connect-wallet {
+    padding: 8px 16px;
+    font-size: 12px;
+    order: 2; /* Connect Wallet stays before hamburger */
+  }
+
+  .logo-icon-img {
+    height: 32px;
+  }
+}
+
+@media (max-width: 480px) {
+  .navbar-container {
+    gap: 8px;
+  }
+
+  .connect-wallet {
+    padding: 6px 12px;
+    font-size: 11px;
+  }
+
+  .hamburger {
+    font-size: 20px;
+  }
+}

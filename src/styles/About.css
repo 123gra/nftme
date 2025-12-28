@@ -1,0 +1,86 @@
+.about-hero {
+  text-align: center;
+  padding: 100px 20px;
+  background: linear-gradient(135deg, #3d0066 0%, #550088 100%);
+}
+
+.about-hero h1 {
+  font-size: 48px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.about-hero p {
+  font-size: 18px;
+  color: #cccccc;
+}
+
+.about-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 80px 20px;
+}
+
+.about-section {
+  margin-bottom: 80px;
+}
+
+.about-section h2 {
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.about-section p {
+  font-size: 16px;
+  color: #cccccc;
+  line-height: 1.8;
+  max-width: 800px;
+}
+
+.values-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 40px;
+  margin-top: 40px;
+}
+
+.value {
+  background: linear-gradient(135deg, rgba(61, 0, 102, 0.3) 0%, rgba(93, 63, 106, 0.3) 100%);
+  border: 1px solid rgba(157, 78, 221, 0.2);
+  padding: 30px;
+  border-radius: 12px;
+}
+
+.value h3 {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.value p {
+  color: #aaaaaa;
+}
+
+@media (max-width: 768px) {
+  .about-hero h1 {
+    font-size: 32px;
+  }
+
+  .values-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .about-hero {
+    padding: 40px 16px;
+  }
+
+  .about-hero h1 {
+    font-size: 24px;
+  }
+
+  .about-content {
+    padding: 40px 16px;
+  }
+}
