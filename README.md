@@ -1,70 +1,83 @@
-# Getting Started with Create React App
+# NFTme – NFT Landing Page
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A single‑page NFT marketplace landing UI built with React, recreating the Carbon Crunch Figma design.  
+Sections include hero, Bitcoin artwork highlight, trending NFTs, popular artists, CTA, and footer.
+
+---
+
+## Tech Stack
+
+- React (Create React App)
+- CSS modules (plain CSS files in `/src/styles`)
+- Assets served from `/public/images`
+
+---
+## App hosted on Vercile
+https://nftme-mu.vercel.app/
+## Getting Started
+
+### 1. Prerequisites
+
+- Node.js 18+ and npm 8+ installed  
+  Check versions:
+
+node -v
+npm -v
+
+
+### 2. Clone the repository
+
+git clone <your-repo-url>.git
+cd <your-repo-folder>
+
+
+### 3. Install dependencies
+
+npm install
+
+This installs React, React‑DOM and all other packages defined in `package.json`. [web:114]
+
+### 4. Start the development server
+
+npm start
+
+text
+
+- App runs on `http://localhost:3000`
+- The dev server reloads automatically when you edit files under `src/`
+
+---
+
+## Project Structure
+
+.
+├── public
+│ └── images # Hero, Bitcoin art, trending NFTs, popular artist avatars, footer icons
+├── src
+│ ├── components # Navbar, Hero, BitcoinArt, TrendingSection, PopularArtists, CTA, Footer, etc.
+│ ├── styles # *.css files for each section
+│ ├── App.js # Assembles page sections
+│ └── index.js # React entry point
+└── README.md
+
+
+Place any new images in `public/images` and reference them as `/images/<file-name>`. [web:81]
+
+---
 
 ## Available Scripts
 
-In the project directory, you can run:
+In the project directory you can run:
 
-### `npm start`
+npm start # Run in development mode on http://localhost:3000
+npm run build # Create optimized production build in /build
+npm test # Run test suite (if tests are added)
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+Scripts are provided by Create React App. [web:116]
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+---
 
-### `npm test`
+## Notes
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
-
-### `npm run build`
-
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
-
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
-
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+- This project is **frontend‑only** and does not connect to a real blockchain or backend.
+- Design closely follows the provided Figma NFT landing page; spacing and layout are tuned for 1366×768 and responsive breakpoints.
